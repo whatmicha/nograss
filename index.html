@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>No Grass</title>
+<meta name="theme-color" content="#191516">
+  <script type="module" crossorigin src="./assets/index.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index.css">
+<meta name="robots" content="noindex">
+<meta name="description" content="Street football. Your crew, your streets. Straßenfußball fürs Handy, kostenlos im Browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="No Grass">
+<meta property="og:description" content="Street football. Your crew, your streets. Straßenfußball fürs Handy, kostenlos im Browser.">
+<meta property="og:url" content="https://whatmicha.github.io/nograss/">
+<meta property="og:image" content="https://whatmicha.github.io/nograss/preview.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="No Grass">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+</head>
+<body>
+<div id="app">
+  <div id="stage"></div>
+  <div id="hud" hidden></div>
+  <div id="menu" hidden></div>
+  <div id="sheet" class="leaf" hidden></div>
+  <div id="pop" hidden></div>
+  <div id="leaving" class="leaf" hidden inert></div>
+  <button id="trip" data-act="hurry" hidden aria-label="Schneller laufen"></button>
+  <div id="wipe" aria-hidden="true"></div>
+  <div id="toast" role="status"></div>
+  <div id="turn">Dreh dein Handy<br>ins Hochformat</div>
+  <div id="boot"><b>NO <br>GRASS</b><p>Own the streets.</p><i><i id="bootbar"></i></i></div>
+</div>
+</body>
+</html>
